@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+.cache/
+
+# Environments
+.env
+.venv/
+
+# Logs and outputs
+logs/
+
+# OS
+.DS_Store
+
+# Archives
+*.zip
